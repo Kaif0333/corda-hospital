@@ -1,0 +1,6 @@
+.env*
+data/
+assets-src/
+blender/
+.ruv-swarm/
+*.tsbuildinfo
